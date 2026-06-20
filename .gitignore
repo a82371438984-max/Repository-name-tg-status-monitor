@@ -1,0 +1,23 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.py[cod]
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.db
+*.session
+*.session-journal
+sessions/
+exports/
+logs/
+.DS_Store
+*.log
+
+# Local runtime data and generated CSV snapshots
+users.csv
+latest_status.csv
+latest_pending_users.csv
